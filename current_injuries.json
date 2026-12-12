@@ -1,0 +1,1401 @@
+{
+ "season": 2026,
+ "weeks": {
+  "14": {
+   "NE": [
+    {
+     "name": "Marcus Jones",
+     "team": "NE",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Caleb Lomu",
+     "team": "NE",
+     "position": "OT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Kyle Williams",
+     "team": "NE",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Drake Maye",
+     "team": "NE",
+     "position": "QB",
+     "status": "Out"
+    }
+   ],
+   "MIN": [
+    {
+     "name": "Gavin Bartholomew",
+     "team": "MIN",
+     "position": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "Carson Wentz",
+     "team": "MIN",
+     "position": "QB",
+     "status": "Out"
+    },
+    {
+     "name": "Myles Price",
+     "team": "MIN",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Isaiah Rodgers",
+     "team": "MIN",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "KC": [
+    {
+     "name": "Omarr Norman-Lott",
+     "team": "KC",
+     "position": "DT",
+     "status": "Out"
+    }
+   ],
+   "CLE": [
+    {
+     "name": "Mike Hall Jr.",
+     "team": "CLE",
+     "position": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "position": "RB",
+     "status": "Out"
+    }
+   ],
+   "ATL": [
+    {
+     "name": "Billy Bowman Jr.",
+     "team": "ATL",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Gervon Dexter Sr.",
+     "team": "ATL",
+     "position": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "LaCale London",
+     "team": "ATL",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Sydney Brown",
+     "team": "ATL",
+     "position": "S",
+     "status": "Questionable"
+    }
+   ],
+   "DET": [
+    {
+     "name": "Tyler Lacy",
+     "team": "DET",
+     "position": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Joe Bachie",
+     "team": "DET",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Ennis Rakestraw Jr.",
+     "team": "DET",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Derrick Moore",
+     "team": "DET",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "TEN": [
+    {
+     "name": "Chandler Zavala",
+     "team": "TEN",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Micah Robinson",
+     "team": "TEN",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Truman Jones",
+     "team": "TEN",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Dan Moore Jr.",
+     "team": "TEN",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "John Franklin-Myers",
+     "team": "TEN",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "MIA": [
+    {
+     "name": "Jared Wayne",
+     "team": "MIA",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Austin Jackson",
+     "team": "MIA",
+     "position": "OT",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Dante Trader Jr.",
+     "team": "MIA",
+     "position": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Ollie Gordon II",
+     "team": "MIA",
+     "position": "RB",
+     "status": "Doubtful"
+    }
+   ],
+   "CHI": [
+    {
+     "name": "Colston Loveland",
+     "team": "CHI",
+     "position": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "position": "RB",
+     "status": "Questionable"
+    }
+   ],
+   "NYJ": [
+    {
+     "name": "Blake Freeland",
+     "team": "NYJ",
+     "position": "OL",
+     "status": "Out"
+    },
+    {
+     "name": "Malachi Moore",
+     "team": "NYJ",
+     "position": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Jamien Sherwood",
+     "team": "NYJ",
+     "position": "LB",
+     "status": "Questionable"
+    }
+   ],
+   "DEN": [
+    {
+     "name": "Taylor Rapp",
+     "team": "DEN",
+     "position": "S",
+     "status": "Questionable"
+    }
+   ],
+   "PHI": [
+    {
+     "name": "Kelee Ringo",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jonathan Jones",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jeremiah Trotter Jr.",
+     "team": "PHI",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Riq Woolen",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "IND": [
+    {
+     "name": "Drew Ogletree",
+     "team": "IND",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Seth McGowan",
+     "team": "IND",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Arden Key",
+     "team": "IND",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Will Mallory",
+     "team": "IND",
+     "position": "TE",
+     "status": "Out"
+    }
+   ],
+   "WAS": [
+    {
+     "name": "Charles Omenihu",
+     "team": "WAS",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Luke McCaffrey",
+     "team": "WAS",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jordan Magee",
+     "team": "WAS",
+     "position": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Antonio Williams",
+     "team": "WAS",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "HOU": [
+    {
+     "name": "Aireontae Ersery",
+     "team": "HOU",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Trent Brown",
+     "team": "HOU",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Jake Hansen",
+     "team": "HOU",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kayshon Boutte",
+     "team": "HOU",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Tank Dell",
+     "team": "HOU",
+     "position": "WR",
+     "status": "Questionable"
+    }
+   ],
+   "CAR": [
+    {
+     "name": "Patrick Jones II",
+     "team": "CAR",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Ikem Ekwonu",
+     "team": "CAR",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Feleipe Franks",
+     "team": "CAR",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Darren Waller",
+     "team": "CAR",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "NO": [
+    {
+     "name": "Martin Emerson Jr.",
+     "team": "NO",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Carl Granderson",
+     "team": "NO",
+     "position": "DE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Charlie Smyth",
+     "team": "NO",
+     "position": "PK",
+     "status": "Questionable"
+    },
+    {
+     "name": "Barion Brown",
+     "team": "NO",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "BAL": [
+    {
+     "name": "Olaivavega Ioane",
+     "team": "BAL",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Rashod Bateman",
+     "team": "BAL",
+     "position": "WR",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Trey Hendrickson",
+     "team": "BAL",
+     "position": "LB",
+     "status": "Out"
+    }
+   ],
+   "TB": [
+    {
+     "name": "Justin Skule",
+     "team": "TB",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Antoine Winfield Jr.",
+     "team": "TB",
+     "position": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Cody Mauch",
+     "team": "TB",
+     "position": "G",
+     "status": "Questionable"
+    }
+   ],
+   "LV": [
+    {
+     "name": "JJ Pegues",
+     "team": "LV",
+     "position": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Darrell Luter Jr.",
+     "team": "LV",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Brock Bowers",
+     "team": "LV",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "LAC": [
+    {
+     "name": "Theo Wease Jr.",
+     "team": "LAC",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Daiyan Henley",
+     "team": "LAC",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "position": "RB",
+     "status": "Out"
+    },
+    {
+     "name": "Tre' Harris",
+     "team": "LAC",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Travis Burke",
+     "team": "LAC",
+     "position": "OT",
+     "status": "Questionable"
+    }
+   ],
+   "SF": [
+    {
+     "name": "Dominick Puni",
+     "team": "SF",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Upton Stout",
+     "team": "SF",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Mike Evans",
+     "team": "SF",
+     "position": "WR",
+     "status": "Questionable"
+    }
+   ],
+   "LA": [
+    {
+     "name": "Omar Speights",
+     "team": "LA",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Josh Wallace",
+     "team": "LA",
+     "position": "CB",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Myles Garrett",
+     "team": "LA",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "SEA": [
+    {
+     "name": "Quenton Nelson",
+     "team": "SEA",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Abraham Lucas",
+     "team": "SEA",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Nehemiah Pritchett",
+     "team": "SEA",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jarran Reed",
+     "team": "SEA",
+     "position": "DT",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Michael Dickson",
+     "team": "SEA",
+     "position": "P",
+     "status": "Questionable"
+    }
+   ],
+   "NYG": [
+    {
+     "name": "Colton Hood",
+     "team": "NYG",
+     "position": "CB",
+     "status": "Questionable"
+    }
+   ],
+   "GB": [
+    {
+     "name": "Sean Rhyan",
+     "team": "GB",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Aaron Banks",
+     "team": "GB",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Skyy Moore",
+     "team": "GB",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "BUF": [
+    {
+     "name": "Greg Rousseau",
+     "team": "BUF",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Dorian Strong",
+     "team": "BUF",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "JAX": [
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Parker Washington",
+     "team": "JAX",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Dennis Gardeck",
+     "team": "JAX",
+     "position": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Quintin Morris",
+     "team": "JAX",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "PIT": [
+    {
+     "name": "Robert Tonyan",
+     "team": "PIT",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Donte Kent",
+     "team": "PIT",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jack Sawyer",
+     "team": "PIT",
+     "position": "LB",
+     "status": "Questionable"
+    }
+   ]
+  },
+  "15": {
+   "LAC": [
+    {
+     "name": "Theo Wease Jr.",
+     "team": "LAC",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Daiyan Henley",
+     "team": "LAC",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "position": "RB",
+     "status": "Out"
+    },
+    {
+     "name": "Tre' Harris",
+     "team": "LAC",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Travis Burke",
+     "team": "LAC",
+     "position": "OT",
+     "status": "Questionable"
+    }
+   ],
+   "SF": [
+    {
+     "name": "Dominick Puni",
+     "team": "SF",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Upton Stout",
+     "team": "SF",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Deebo Samuel Sr.",
+     "team": "SF",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Mike Evans",
+     "team": "SF",
+     "position": "WR",
+     "status": "Questionable"
+    }
+   ],
+   "PHI": [
+    {
+     "name": "Kelee Ringo",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jonathan Jones",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jeremiah Trotter Jr.",
+     "team": "PHI",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Riq Woolen",
+     "team": "PHI",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "SEA": [
+    {
+     "name": "Quenton Nelson",
+     "team": "SEA",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Abraham Lucas",
+     "team": "SEA",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Nehemiah Pritchett",
+     "team": "SEA",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jarran Reed",
+     "team": "SEA",
+     "position": "DT",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Michael Dickson",
+     "team": "SEA",
+     "position": "P",
+     "status": "Questionable"
+    }
+   ],
+   "BUF": [
+    {
+     "name": "Greg Rousseau",
+     "team": "BUF",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Dorian Strong",
+     "team": "BUF",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "CHI": [
+    {
+     "name": "Colston Loveland",
+     "team": "CHI",
+     "position": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "position": "RB",
+     "status": "Questionable"
+    }
+   ],
+   "GB": [
+    {
+     "name": "Sean Rhyan",
+     "team": "GB",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Aaron Banks",
+     "team": "GB",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Skyy Moore",
+     "team": "GB",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "MIA": [
+    {
+     "name": "Jared Wayne",
+     "team": "MIA",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Austin Jackson",
+     "team": "MIA",
+     "position": "OT",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Dante Trader Jr.",
+     "team": "MIA",
+     "position": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Ollie Gordon II",
+     "team": "MIA",
+     "position": "RB",
+     "status": "Doubtful"
+    }
+   ],
+   "TEN": [
+    {
+     "name": "Chandler Zavala",
+     "team": "TEN",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Micah Robinson",
+     "team": "TEN",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Truman Jones",
+     "team": "TEN",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Dan Moore Jr.",
+     "team": "TEN",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "John Franklin-Myers",
+     "team": "TEN",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "IND": [
+    {
+     "name": "Drew Ogletree",
+     "team": "IND",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Seth McGowan",
+     "team": "IND",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Arden Key",
+     "team": "IND",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Will Mallory",
+     "team": "IND",
+     "position": "TE",
+     "status": "Out"
+    }
+   ],
+   "NYG": [
+    {
+     "name": "Colton Hood",
+     "team": "NYG",
+     "position": "CB",
+     "status": "Questionable"
+    }
+   ],
+   "CLE": [
+    {
+     "name": "Mike Hall Jr.",
+     "team": "CLE",
+     "position": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "position": "RB",
+     "status": "Out"
+    }
+   ],
+   "PIT": [
+    {
+     "name": "Robert Tonyan",
+     "team": "PIT",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Rico Dowdle",
+     "team": "PIT",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Donte Kent",
+     "team": "PIT",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jack Sawyer",
+     "team": "PIT",
+     "position": "LB",
+     "status": "Questionable"
+    }
+   ],
+   "BAL": [
+    {
+     "name": "Olaivavega Ioane",
+     "team": "BAL",
+     "position": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Rashod Bateman",
+     "team": "BAL",
+     "position": "WR",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Trey Hendrickson",
+     "team": "BAL",
+     "position": "LB",
+     "status": "Out"
+    }
+   ],
+   "TB": [
+    {
+     "name": "Justin Skule",
+     "team": "TB",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Antoine Winfield Jr.",
+     "team": "TB",
+     "position": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Chris Godwin Jr.",
+     "team": "TB",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Cody Mauch",
+     "team": "TB",
+     "position": "G",
+     "status": "Questionable"
+    }
+   ],
+   "NO": [
+    {
+     "name": "Martin Emerson Jr.",
+     "team": "NO",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Carl Granderson",
+     "team": "NO",
+     "position": "DE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Charlie Smyth",
+     "team": "NO",
+     "position": "PK",
+     "status": "Questionable"
+    },
+    {
+     "name": "Barion Brown",
+     "team": "NO",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "WAS": [
+    {
+     "name": "Charles Omenihu",
+     "team": "WAS",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Luke McCaffrey",
+     "team": "WAS",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jordan Magee",
+     "team": "WAS",
+     "position": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Antonio Williams",
+     "team": "WAS",
+     "position": "WR",
+     "status": "Out"
+    }
+   ],
+   "ATL": [
+    {
+     "name": "Billy Bowman Jr.",
+     "team": "ATL",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Gervon Dexter Sr.",
+     "team": "ATL",
+     "position": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "LaCale London",
+     "team": "ATL",
+     "position": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Sydney Brown",
+     "team": "ATL",
+     "position": "S",
+     "status": "Questionable"
+    }
+   ],
+   "CAR": [
+    {
+     "name": "Patrick Jones II",
+     "team": "CAR",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Ikem Ekwonu",
+     "team": "CAR",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Feleipe Franks",
+     "team": "CAR",
+     "position": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Darren Waller",
+     "team": "CAR",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "HOU": [
+    {
+     "name": "Aireontae Ersery",
+     "team": "HOU",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Trent Brown",
+     "team": "HOU",
+     "position": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Jake Hansen",
+     "team": "HOU",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kayshon Boutte",
+     "team": "HOU",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Tank Dell",
+     "team": "HOU",
+     "position": "WR",
+     "status": "Questionable"
+    }
+   ],
+   "JAX": [
+    {
+     "name": "Jakobi Meyers",
+     "team": "JAX",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Parker Washington",
+     "team": "JAX",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Dennis Gardeck",
+     "team": "JAX",
+     "position": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Quintin Morris",
+     "team": "JAX",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "ARI": [
+    {
+     "name": "Eku Leota",
+     "team": "ARI",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Max Melton",
+     "team": "ARI",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Cody Simon",
+     "team": "ARI",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Jon Gaines II",
+     "team": "ARI",
+     "position": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Carson Beck",
+     "team": "ARI",
+     "position": "QB",
+     "status": "Out"
+    }
+   ],
+   "NYJ": [
+    {
+     "name": "Blake Freeland",
+     "team": "NYJ",
+     "position": "OL",
+     "status": "Out"
+    },
+    {
+     "name": "Malachi Moore",
+     "team": "NYJ",
+     "position": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Jamien Sherwood",
+     "team": "NYJ",
+     "position": "LB",
+     "status": "Questionable"
+    }
+   ],
+   "LV": [
+    {
+     "name": "JJ Pegues",
+     "team": "LV",
+     "position": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Darrell Luter Jr.",
+     "team": "LV",
+     "position": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Brock Bowers",
+     "team": "LV",
+     "position": "TE",
+     "status": "Questionable"
+    }
+   ],
+   "DEN": [
+    {
+     "name": "Taylor Rapp",
+     "team": "DEN",
+     "position": "S",
+     "status": "Questionable"
+    }
+   ],
+   "LA": [
+    {
+     "name": "Omar Speights",
+     "team": "LA",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Josh Wallace",
+     "team": "LA",
+     "position": "CB",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Myles Garrett",
+     "team": "LA",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "DAL": [
+    {
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "position": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "position": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "KaVontae Turpin",
+     "team": "DAL",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jonathan Mingo",
+     "team": "DAL",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jake Ferguson",
+     "team": "DAL",
+     "position": "TE",
+     "status": "Out"
+    }
+   ],
+   "MIN": [
+    {
+     "name": "Gavin Bartholomew",
+     "team": "MIN",
+     "position": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "Carson Wentz",
+     "team": "MIN",
+     "position": "QB",
+     "status": "Out"
+    },
+    {
+     "name": "Myles Price",
+     "team": "MIN",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Isaiah Rodgers",
+     "team": "MIN",
+     "position": "CB",
+     "status": "Out"
+    }
+   ],
+   "DET": [
+    {
+     "name": "Tyler Lacy",
+     "team": "DET",
+     "position": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Joe Bachie",
+     "team": "DET",
+     "position": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Ennis Rakestraw Jr.",
+     "team": "DET",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Derrick Moore",
+     "team": "DET",
+     "position": "DE",
+     "status": "Questionable"
+    }
+   ],
+   "KC": [
+    {
+     "name": "Omarr Norman-Lott",
+     "team": "KC",
+     "position": "DT",
+     "status": "Out"
+    }
+   ],
+   "NE": [
+    {
+     "name": "Marcus Jones",
+     "team": "NE",
+     "position": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Caleb Lomu",
+     "team": "NE",
+     "position": "OT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Kyle Williams",
+     "team": "NE",
+     "position": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Drake Maye",
+     "team": "NE",
+     "position": "QB",
+     "status": "Out"
+    }
+   ]
+  }
+ }
+}
